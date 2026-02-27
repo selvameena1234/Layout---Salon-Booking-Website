@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Luxe Salon</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+  <script>
+    
+const loginNavBtn = document.getElementById('loginNavBtn');
+const loginModal = document.getElementById('loginModal');
+
+loginNavBtn.addEventListener('click', () => {
+    loginModal.style.display = 'flex';
+});
+
+window.addEventListener('click', (event) => {
+    if (event.target === loginModal) {
+        loginModal.style.display = 'none';
+    }
+});
+
+document.getElementById('continueBtn').addEventListener('click', () => {
+    const phone = document.getElementById('phoneNumber').value;
+    if(phone) {
+        alert("Verification code sent to " + phone);
+    } else {
+        alert("Please enter a phone number");
+    }
+});
+  </script>
+  <nav class="navbar">
+    <div class="logo">Luxe Salon</div>
+    <ul class="nav-links">
+    <a href="home.html">  <li class="active">Home</li></a>
+      <a href="services.html"><li>Services</li></a>
+      <a href="membership.html"><li>Membership</li></a>
+    </ul>
+    <button class="login-btn">Login</button>
+  </nav>
+
+  <section class="hero">
+    <div class="overlay">
+      <h1>Book Your Perfect Salon Appointment</h1>
+      <p>
+        Experience the ultimate in beauty and relaxation with our expert team
+        and luxurious treatments.
+      </p>
+
+      <div class="hero-buttons">
+       <a href="book app.html"><button class="primary-btn">Book Appointment</button></a>
+      <a href="membership.html"><button class="secondary-btn">Get Membership</button></a>
+      </div>
+    </div>
+  </section>
+
+<section class="why-choose">
+  <h2>Why Choose Us</h2>
+
+  <div class="features">
+
+    <div class="feature-card">
+      <div class="icon">✂️</div>
+      <h3>Expert Stylists</h3>
+      <p>
+        Our team of highly skilled stylists are passionate about
+        creating stunning looks tailored to your individual style.
+      </p>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon">💲</div>
+      <h3>Affordable Pricing</h3>
+      <p>
+        We offer competitive pricing without compromising on quality,
+        ensuring you receive exceptional value.
+      </p>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon">🛡️</div>
+      <h3>Hygienic</h3>
+      <p>
+        We maintain the highest standards of cleanliness and hygiene
+        to ensure a safe and comfortable experience.
+      </p>
+    </div>
+
+    <div class="feature-card">
+      <div class="icon">📅</div>
+      <h3>Easy Booking</h3>
+      <p>
+        Our user-friendly online booking system makes it easy to
+        schedule your appointments at your convenience.
+      </p>
+    </div>
+
+  </div>
+</section>
+<section class="testimonials">
+  <h2>Testimonials</h2>
+
+  <div class="testimonial-card">
+
+    <div class="user-info">
+      <img src="user.jpg" alt="user">
+      <div>
+        <h3>Sophia Bennett</h3>
+        <span>2 months ago</span>
+      </div>
+    </div>
+
+    <div class="stars">★★★★★</div>
+
+    <p class="review">
+      I had an amazing experience at Luxe Salon! The staff was incredibly friendly
+      and professional, and I absolutely loved my new haircut. I highly recommend
+      this salon to anyone looking for top-notch service and a stylish, modern look.
+    </p>
+
+    <div class="reaction">
+      <span>👍 10</span>
+      <span>👎 1</span>
+    </div>
+
+  </div>
+</section>
+<section class="cta">
+  <h1>Book Your Perfect Salon Appointment</h1>
+  <p>
+    Experience the ultimate in beauty and relaxation with our expert team
+    and luxurious treatments.
+  </p>
+
+  <div class="cta-buttons">
+    <button class="btn-primary">Book Appointment</button>
+    <button class="btn-outline">Get Membership</button>
+  </div>
+</section>
+
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h2 class="logo"><i class="fa-solid fa-spa"></i> Luxe Salon</h2>
+            <div class="social-icons">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-linkedin-in"></i>
+            </div>
+        </div>
+
+        <div class="footer-box">
+            <h3>Terms & Policies</h3>
+            <p>Terms of Service</p>
+            <p>Privacy Policy</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Home</h3>
+            <p>Service</p>
+            <p>Membership</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact</h3>
+            <p>(+234) 8089466435</p>
+            <p>agencycr@gmail.com</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="copyright">
+        <p>Copyright, Luxe Salon 2022. All rights reserved.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>

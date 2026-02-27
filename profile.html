@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Luxe Salon</title>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Luxe Salon</div>
+    <ul class="nav-links">
+      <a href="home.html">Home</li></a>
+      <a href="services.html"><li>Services</li></a>
+      <a href="membership.html"><li>Membership</li></a>
+    </ul>
+    <button class="login-btn">Login</button>
+  </nav>
+
+<section class="dashboard-section">
+    <div class="user-header">
+        <img src="profile-avatar.jpg" alt="Sophia Bennett" class="profile-img">
+        <div class="user-info">
+            <h1 class="user-name">Sophia Bennett</h1>
+            <p class="user-email">sophia.bennett@email.com</p>
+        </div>
+    </div>
+
+    <div class="tabs">
+        <button class="tab-item active">Upcoming Bookings</button>
+    </div>
+
+    <div class="bookings-list">
+        <div class="booking-card">
+            <div class="booking-details">
+                <span class="booking-id">Booking ID: #12345</span>
+                <h3 class="service-name">Haircut & Style</h3>
+                <p class="booking-meta">
+                    Date: July 15, 2024 • Time: 2:00 PM • Stylist: Emily Carter • Status: <span class="status">Confirmed</span>
+                </p>
+                <button class="btn-action">Cancel</button>
+            </div>
+            <div class="booking-image">
+                <img src="haircut-preview.jpg" alt="Haircut Service">
+            </div>
+        </div>
+
+        <div class="booking-card">
+            <div class="booking-details">
+                <span class="booking-id">Booking ID: #67890</span>
+                <h3 class="service-name">Manicure</h3>
+                <p class="booking-meta">
+                    Date: July 20, 2024 • Time: 10:00 AM • Stylist: Olivia Davis • Status: <span class="status">Confirmed</span>
+                </p>
+                <button class="btn-action">Reschedule</button>
+            </div>
+            <div class="booking-image">
+                <img src="manicure-preview.jpg" alt="Manicure Service">
+            </div>
+        </div>
+    </div>
+
+    <div class="logout-container">
+       <a href="home.html" class="btn-logout">Logout</a>
+    </div>
+</section>
